@@ -1,0 +1,130 @@
+You are building a complete, fully responsive mental health support website for a hackathon.  
+The theme: “Therapeutic Conversation Flow Generator for Youth Mental Wellness”.
+
+The website must look visually stunning, modern, professional, soft, and emotionally comforting.  
+Use clean UI, soft gradients, round corners, animations, and friendly colors.
+
+=========================
+🔷 PROJECT REQUIREMENTS
+=========================
+Build a multi-page website with the following pages:
+
+1. **Home Page (/)**  
+   - Hero title: “MindMend – Your Personal Therapeutic Companion”  
+   - Soft gradient background (pastel purple + teal)  
+   - A friendly emotional-support mascot/character (SVG illustration)  
+   - Main CTA: “Start Mood Check”  
+   - Sub-CTA: “Explore Tools”  
+   - 3 Feature cards:  
+        * AI-guided CBT conversation  
+        * Mood-adaptive support  
+        * Crisis safety toolkit  
+   - Smooth fade + slide animations  
+   - Mobile responsive
+
+2. **Mood Check Page (/mood)**  
+   - Question: “How are you feeling today?”  
+   - Mood buttons as soft emoji bubbles:  
+       * Happy  
+       * Sad  
+       * Overwhelmed  
+       * Anxious  
+       * Angry  
+       * Numb  
+   - On click → Redirect to the Conversation Flow page with selected mood stored in state/URL.
+
+3. **Therapeutic Flow Page (/flow)**  
+   - Chat-style interface (left = user bubbles, right = AI bubbles)  
+   - Must use evidence-based micro-interventions based on CBT/DBT principles  
+   - The flow should include:  
+        * validation  
+        * grounding questions  
+        * reframing  
+        * thought → emotion → action mapping  
+   - Autofill suggestions like:  
+        * “I feel stressed because…”  
+        * “I want to talk about…”  
+   - A progress indicator (3-step dot animation)
+
+4. **Toolkit Page (/toolkit)**  
+   - List of immediate self-help tools:  
+       * 1-minute breathing exercise (animated circle expand/contract)  
+       * Grounding (5-4-3-2-1 method)  
+       * Positive affirmation generator  
+       * Journal prompt generator  
+   - Beautiful card layout with icons  
+   - Soft shadows + hover animations
+
+5. **Crisis Safety Page (/crisis-safe)**  
+   - Clear supportive message (safe for teens)  
+   - Buttons for emergency helplines in India  
+   - Distress-de-escalation instructions (no graphic details)  
+   - Simple, comforting UI  
+   - NO self-harm instructions — only supportive, calm text.
+
+6. **About Page (/about)**  
+   - Short description of the innovation  
+   - Why this platform is unique  
+   - Evidence-based approach (CBT + DBT)  
+   - Student-built hackathon project  
+   - Clean, minimal design
+
+=========================
+🎨 DESIGN SYSTEM
+=========================
+- Colors:  
+   * #A78BFA (soft violet)  
+   * #6EE7B7 (mint green)  
+   * #FDE68A (warm yellow)  
+   * #F9A8D4 (light pink)  
+- Typography:  
+   * Headings: Poppins / Inter  
+   * Body: Inter / Nunito  
+- UI Style:  
+   * Rounded corners (14–20px)  
+   * Smooth hover animations  
+   * Subtle shadows  
+   * Accessible contrast  
+- Components:  
+   * Buttons  
+   * Cards  
+   * Gradient hero sections  
+   * Chat bubbles
+
+=========================
+💡 UNIQUE FEATURES (IMPORTANT FOR HACKATHON)
+=========================
+- Adaptive chat that changes tone based on selected mood  
+- Safe, supportive responses  
+- CBT-based structured micro-guidance  
+- Emotion chip selector  
+- Local storage to remember user’s last mood  
+- A cute animated mascot (SVG) that reacts to mood  
+- Modern transitions + micro-interactions  
+- Completely user-friendly for 13–19 age group  
+- No harmful content allowed  
+
+=========================
+⚙️ TECH REQUIREMENTS
+=========================
+- Pure HTML/CSS/JavaScript OR React (your choice)  
+- Must be responsive on mobile  
+- Use clean code structure  
+- Use smooth animations (CSS or GSAP)  
+- Include comments for clarity  
+- Keep components reusable  
+
+=========================
+🎯 OUTPUT FORMAT
+=========================
+Provide:
+1. **Complete code for all pages**  
+2. **Folder structure**  
+3. **CSS styling**  
+4. **JS functionality**  
+5. **Chat flow logic**  
+6. **Animations**  
+7. **Any needed assets**  
+8. **Deployment instructions**  
+
+Make the UI visually stunning, emotionally comforting, modern, and unique enough to win a hackathon.
