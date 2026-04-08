@@ -16,29 +16,40 @@ pnpm workspace monorepo using TypeScript. Contains the MindMend mental health pl
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 - **Frontend**: React + Vite + Tailwind CSS + shadcn/ui
+- **AI**: OpenAI `gpt-4o-mini` via Replit AI Integrations (no user API key needed)
 
 ## Artifacts
 
 ### MindMend – Mental Health Support (`artifacts/mindmend`)
 - **Preview path**: `/`
-- **Type**: react-vite (frontend-only, no backend)
+- **Type**: react-vite (frontend)
 - **Pages**:
-  - `/` — Home hero with mascot, feature cards, CBT/DBT info
+  - `/` — Home hero with animated mascot, feature cards, CBT/DBT info
   - `/mood` — Mood selector with 6 moods (Happy, Sad, Overwhelmed, Anxious, Angry, Numb)
-  - `/flow` — Therapeutic chat flow (CBT-based: validation → grounding → reframing → mapping → closing)
-  - `/toolkit` — Self-help tools: breathing, 5-4-3-2-1 grounding, affirmations, journal prompts
-  - `/crisis-safe` — Crisis support with Indian helplines and de-escalation steps
+  - `/flow` — Real-time AI chat with SERENITY (CBT/DBT: Opening → Exploring → Reflecting → Growing → Closing)
+  - `/toolkit` — Self-help tools: breathing circle, 5-4-3-2-1 grounding, affirmations, journal prompts
+  - `/crisis-safe` — Crisis support with Indian helplines (iCall, Vandrevala, NIMHANS) and de-escalation
   - `/about` — Platform description, CBT/DBT approach, hackathon info
 - **Key features**:
-  - Animated SVG mascot reacting to mood
-  - Mood-adaptive CBT/DBT conversation flows
+  - Animated SVG mascot reacting to mood (6 expression states)
+  - Real SERENITY AI companion (streaming SSE via `gpt-4o-mini`)
+  - Mood-adaptive CBT/DBT conversation stages
   - Local storage for last mood persistence
   - Fully responsive, mobile-friendly
   - Pastel design system (violet, mint, pink, yellow)
   - Animated breathing circle, grounding exercise tracker
 
 ### API Server (`artifacts/api-server`)
-- Express 5 backend (currently minimal, serves health endpoint)
+- **Preview path**: `/api`
+- **Type**: Express 5 backend
+- **Routes**:
+  - `POST /api/openai/conversations` — Create a new SERENITY conversation
+  - `GET /api/openai/conversations/:id` — Get conversation + message history
+  - `DELETE /api/openai/conversations/:id` — Delete a conversation
+  - `GET /api/openai/conversations/:id/messages` — List messages
+  - `POST /api/openai/conversations/:id/messages` — Stream SERENITY's reply (SSE)
+- **AI**: Uses `@workspace/integrations-openai-ai-server` (Replit OpenAI integration, billed to Replit credits)
+- **DB tables**: `conversations`, `messages` (PostgreSQL via Drizzle)
 
 ## Key Commands
 
